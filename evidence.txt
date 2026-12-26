@@ -1,0 +1,15 @@
+test_accepted (test_controller.Tests.test_accepted) ... ok
+test_demo (test_controller.Tests.test_demo) ... ok
+test_guard_priority (test_controller.Tests.test_guard_priority) ... ok
+test_idle (test_controller.Tests.test_idle) ... ok
+test_jam (test_controller.Tests.test_jam) ... ok
+test_reject_latched (test_controller.Tests.test_reject_latched) ... ok
+test_reset_not_restart (test_controller.Tests.test_reset_not_restart) ... ok
+test_start (test_controller.Tests.test_start) ... ok
+test_start_blocked_by_part (test_controller.Tests.test_start_blocked_by_part) ... ok
+test_stop_priority_and_edge (test_controller.Tests.test_stop_priority_and_edge) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.002s
+
+OK

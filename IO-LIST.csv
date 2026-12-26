@@ -1,0 +1,11 @@
+symbol,direction,meaning
+start,IN,Simulated start pushbutton
+stop,IN,Simulated process stop
+guard_closed,IN,Simulated guard status (not certified safety feedback)
+part_present,IN,Simulated entry photoeye
+reject,IN,Simulated classification at entry
+part_exited,IN,Simulated exit photoeye
+reset,IN,Simulated fault acknowledgement
+conveyor_enable,OUT,Virtual conveyor indicator
+reject_gate,OUT,Virtual reject indicator
+alarm,OUT,Fault code indicator

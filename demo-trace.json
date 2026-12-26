@@ -1,0 +1,249 @@
+[
+  {
+    "label": "start",
+    "inputs": {
+      "start": true,
+      "stop": false,
+      "guard_closed": true,
+      "part_present": false,
+      "reject": false,
+      "part_exited": false,
+      "reset": false
+    },
+    "state": "RUNNING",
+    "conveyor_enable": true,
+    "reject_gate": false,
+    "alarm": "",
+    "accepted": 0,
+    "rejected": 0,
+    "sorting_age_scans": 0
+  },
+  {
+    "label": "good part",
+    "inputs": {
+      "start": false,
+      "stop": false,
+      "guard_closed": true,
+      "part_present": true,
+      "reject": false,
+      "part_exited": false,
+      "reset": false
+    },
+    "state": "SORTING",
+    "conveyor_enable": true,
+    "reject_gate": false,
+    "alarm": "",
+    "accepted": 0,
+    "rejected": 0,
+    "sorting_age_scans": 0
+  },
+  {
+    "label": "exit",
+    "inputs": {
+      "start": false,
+      "stop": false,
+      "guard_closed": true,
+      "part_present": false,
+      "reject": false,
+      "part_exited": true,
+      "reset": false
+    },
+    "state": "RUNNING",
+    "conveyor_enable": true,
+    "reject_gate": false,
+    "alarm": "",
+    "accepted": 1,
+    "rejected": 0,
+    "sorting_age_scans": 0
+  },
+  {
+    "label": "reject part",
+    "inputs": {
+      "start": false,
+      "stop": false,
+      "guard_closed": true,
+      "part_present": true,
+      "reject": true,
+      "part_exited": false,
+      "reset": false
+    },
+    "state": "SORTING",
+    "conveyor_enable": true,
+    "reject_gate": true,
+    "alarm": "",
+    "accepted": 1,
+    "rejected": 0,
+    "sorting_age_scans": 0
+  },
+  {
+    "label": "wait",
+    "inputs": {
+      "start": false,
+      "stop": false,
+      "guard_closed": true,
+      "part_present": false,
+      "reject": false,
+      "part_exited": false,
+      "reset": false
+    },
+    "state": "SORTING",
+    "conveyor_enable": true,
+    "reject_gate": true,
+    "alarm": "",
+    "accepted": 1,
+    "rejected": 0,
+    "sorting_age_scans": 1
+  },
+  {
+    "label": "exit reject",
+    "inputs": {
+      "start": false,
+      "stop": false,
+      "guard_closed": true,
+      "part_present": false,
+      "reject": false,
+      "part_exited": true,
+      "reset": false
+    },
+    "state": "RUNNING",
+    "conveyor_enable": true,
+    "reject_gate": false,
+    "alarm": "",
+    "accepted": 1,
+    "rejected": 1,
+    "sorting_age_scans": 0
+  },
+  {
+    "label": "jam part",
+    "inputs": {
+      "start": false,
+      "stop": false,
+      "guard_closed": true,
+      "part_present": true,
+      "reject": false,
+      "part_exited": false,
+      "reset": false
+    },
+    "state": "SORTING",
+    "conveyor_enable": true,
+    "reject_gate": false,
+    "alarm": "",
+    "accepted": 1,
+    "rejected": 1,
+    "sorting_age_scans": 0
+  },
+  {
+    "label": "wait 1",
+    "inputs": {
+      "start": false,
+      "stop": false,
+      "guard_closed": true,
+      "part_present": false,
+      "reject": false,
+      "part_exited": false,
+      "reset": false
+    },
+    "state": "SORTING",
+    "conveyor_enable": true,
+    "reject_gate": false,
+    "alarm": "",
+    "accepted": 1,
+    "rejected": 1,
+    "sorting_age_scans": 1
+  },
+  {
+    "label": "wait 2",
+    "inputs": {
+      "start": false,
+      "stop": false,
+      "guard_closed": true,
+      "part_present": false,
+      "reject": false,
+      "part_exited": false,
+      "reset": false
+    },
+    "state": "SORTING",
+    "conveyor_enable": true,
+    "reject_gate": false,
+    "alarm": "",
+    "accepted": 1,
+    "rejected": 1,
+    "sorting_age_scans": 2
+  },
+  {
+    "label": "wait 3",
+    "inputs": {
+      "start": false,
+      "stop": false,
+      "guard_closed": true,
+      "part_present": false,
+      "reject": false,
+      "part_exited": false,
+      "reset": false
+    },
+    "state": "FAULT",
+    "conveyor_enable": false,
+    "reject_gate": false,
+    "alarm": "PART_TIMEOUT",
+    "accepted": 1,
+    "rejected": 1,
+    "sorting_age_scans": 3
+  },
+  {
+    "label": "reset",
+    "inputs": {
+      "start": false,
+      "stop": false,
+      "guard_closed": true,
+      "part_present": false,
+      "reject": false,
+      "part_exited": false,
+      "reset": true
+    },
+    "state": "IDLE",
+    "conveyor_enable": false,
+    "reject_gate": false,
+    "alarm": "",
+    "accepted": 1,
+    "rejected": 1,
+    "sorting_age_scans": 0
+  },
+  {
+    "label": "new start",
+    "inputs": {
+      "start": true,
+      "stop": false,
+      "guard_closed": true,
+      "part_present": false,
+      "reject": false,
+      "part_exited": false,
+      "reset": false
+    },
+    "state": "RUNNING",
+    "conveyor_enable": true,
+    "reject_gate": false,
+    "alarm": "",
+    "accepted": 1,
+    "rejected": 1,
+    "sorting_age_scans": 0
+  },
+  {
+    "label": "guard open",
+    "inputs": {
+      "start": false,
+      "stop": false,
+      "guard_closed": false,
+      "part_present": false,
+      "reject": false,
+      "part_exited": false,
+      "reset": false
+    },
+    "state": "FAULT",
+    "conveyor_enable": false,
+    "reject_gate": false,
+    "alarm": "GUARD_OPEN",
+    "accepted": 1,
+    "rejected": 1,
+    "sorting_age_scans": 0
+  }
+]
